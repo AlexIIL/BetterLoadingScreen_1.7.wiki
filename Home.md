@@ -27,7 +27,17 @@ This only has one property: `colour`, which sets the background colour.
 For example:
 
 ```json
-
+{
+  "type": "CLEAR_COLOUR",
+  "colour": "FFDD49"
+}
 ```
+
+will have a background colour of bright yellow.
+
+If you surround that example with `[`square brackets`]` (to make an array) and overwrite `images.json` you will get this:
+
+![Screenshot from 2025-05-09 22-25-23](https://github.com/user-attachments/assets/7f91dc3a-2b19-4417-b1e5-2ac5e29076a8)
+
 
 
