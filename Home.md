@@ -39,5 +39,7 @@ If you surround that example with `[`square brackets`]` (to make an array) and o
 
 ![Screenshot from 2025-05-09 22-25-23](https://github.com/user-attachments/assets/7f91dc3a-2b19-4417-b1e5-2ac5e29076a8)
 
+# STATIC
+
 
 
