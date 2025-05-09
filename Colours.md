@@ -12,4 +12,4 @@ For example:
 * `010000` is very slightly (0.3%) more red than completely black (but is almost unnoticeable) 
 * `100000` is about 6% more red than completely black.
 
-You should probably use a colour picker tool (like what [duckduckdo](https://duckduckgo.com/?t=lm&q=colour+picker&ia=answer) or [google](https://www.google.com/search?q=colour+picker) and then use the `HEX` or `#` value.
+You should probably use a colour picker tool (like what [duckduckdo](https://duckduckgo.com/?t=lm&q=colour+picker&ia=answer) or [google](https://www.google.com/search?q=colour+picker) and then use the `HEX` or `#` value).
